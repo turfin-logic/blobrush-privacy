@@ -92,9 +92,9 @@
             <td>Processed by Google Play; verified client-side on device to unlock and restore purchases.</td>
           </tr>
           <tr>
-            <td><strong>Fonts &amp; External Legal Links</strong></td>
-            <td>IP address &amp; standard browser headers when fetching <code>Fredoka</code> font or opening legal pages in system browser.</td>
-            <td>Google Fonts (<code>fonts.googleapis.com</code> / <code>fonts.gstatic.com</code>) &amp; GitHub Pages CDN.</td>
+            <td><strong>Fonts &amp; External Links</strong></td>
+            <td>IP address &amp; standard browser headers when fetching <code>Fredoka</code> font or opening legal pages / Play Store links (e.g., Cube Run) in the system browser.</td>
+            <td>Google Fonts (<code>fonts.googleapis.com</code> / <code>fonts.gstatic.com</code>), Google Play, &amp; GitHub Pages CDN.</td>
           </tr>
         </tbody>
       </table></div>
@@ -111,7 +111,7 @@
       <p>Blob Rush integrates Google AdMob (App ID <code>ca-app-pub-7135509336156881~3593639928</code>) to display <strong>App Open</strong>, <strong>Interstitial</strong>, and optional <strong>Rewarded Video</strong> advertisements. (Blob Rush does not display Banner advertisements.) Depending on your region and consent settings, Google and certified partners may process your Android Advertising ID, IP address, approximate location derived from IP, device/OS details, performance diagnostics, and ad interaction metrics for ad serving, frequency capping, measurement, and fraud prevention.</p>
       <p>Before initializing AdMob, Blob Rush invokes Google's User Messaging Platform (UMP) consent check (<code>requestConsentInfo</code> / <code>showConsentForm</code>) and skips AdMob initialization if <code>canRequestAds</code> is false. In regions where consent modification is required (such as the EEA/UK and applicable US states), <strong>Settings &rarr; Privacy Choices</strong> appears automatically inside the game to re-open Google's privacy options form (<code>showPrivacyOptionsForm</code>).</p>
       <p>Learn more at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Disclosures</a>. Note: Blob Rush does not set an in-code AdMob age flag override (<code>tagForUnderAgeOfConsent</code> / <code>maxAdContentRating</code>); Play Console target audience and AdMob dashboard settings govern those controls.</p>
-      <p><strong>Remove Ads Note:</strong> Buying <strong>AD-LITE</strong> or <strong>VIP AD-FREE</strong> hides targeted ads as described in Section 5, but does not erase records stored by Google Play or replace device Ad ID reset options (Android <em>Settings &rarr; Google &rarr; Ads</em>).</p>
+      <p><strong>Remove Ads Note:</strong> Buying <strong>AD-LITE</strong> or <strong>VIP AD-FREE</strong> removes all specified ad formats (both personalized and non-personalized) as described in Section 5, but does not erase records stored by Google Play or replace device Ad ID reset options (Android <em>Settings &rarr; Google &rarr; Ads</em>).</p>
     </section>
 
     <section id="s5">
@@ -133,7 +133,7 @@
       <h2>7. Network Requests &amp; Android Permissions</h2>
       <ul>
         <li><strong>Permissions Declared:</strong> <code>INTERNET</code> (ads &amp; Play Billing), <code>VIBRATE</code> (native haptic feedback), and <code>AD_ID</code> (AdMob SDK), plus standard Google Play Billing / AdMob / AndroidX merged permissions (<code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_ADSERVICES_*</code>, <code>BILLING</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>).</li>
-        <li><strong>Fonts &amp; Legal Links:</strong> Loads the <code>Fredoka</code> font from Google Fonts and opens Privacy / Terms pages externally via the system browser when tapped in Settings.</li>
+        <li><strong>Fonts &amp; External Links:</strong> Loads the <code>Fredoka</code> font from Google Fonts and opens Privacy, Terms, or external Google Play Store links (such as Cube Run) via the system browser when tapped.</li>
         <li><strong>Regional Selector (Legal Pages Only):</strong> Uses local browser timezone/locale hints purely on-device (saved in <code>localStorage</code>) with zero external Geo-IP requests or tracking.</li>
       </ul>
     </section>
