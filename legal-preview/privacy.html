@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Blob Rush</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="legal.css">
+</head>
+<body>
+  <main class="page-wrap">
+    <header class="doc-head">
+      <div class="brand-row">
+        <div class="comic-logo" aria-label="Blob Rush"><span class="cl-blob">BLOB</span><span class="cl-rush">RUSH</span></div>
+        <nav class="doc-switch" aria-label="Legal documents">
+          <a href="privacy.html" aria-current="page">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+        </nav>
+      </div>
+      <div class="doc-ribbon"><h1>Privacy Policy</h1></div>
+      <div class="meta-grid">
+        <span><strong>Developer:</strong> YunoAI</span>
+        <span><strong>Package ID:</strong> <code>com.turfin226.blobrush</code></span>
+        <span><strong>Contact:</strong> <a href="mailto:reorcapital@gmail.com">reorcapital@gmail.com</a></span>
+        <span><strong>Effective / Updated:</strong> December 15, 2026</span>
+      </div>
+    </header>
+
+    <section class="region-bar" aria-label="Regional legal highlight controls">
+      <div class="region-controls">
+        <label for="region-search">Region / Country:</label>
+        <input id="region-search" class="region-search" type="search" placeholder="Search country..." aria-label="Search country or region">
+        <select id="region-select" class="region-select" aria-label="Select country or global view"></select>
+        <button id="region-reset" class="region-reset-btn" type="button">Reset</button>
+      </div>
+      <p id="region-status" class="region-status">Worldwide / Global View — Complete global privacy disclosures shown below.</p>
+      <div id="region-highlight-banner" class="region-highlight-banner" hidden></div>
+      <p class="region-disclaimer">Regional highlights are provided for convenience only and never alter your statutory rights, governing law, or ad consent settings. Detection runs 100% locally in your browser with zero external Geo-IP tracking, and complete global disclosures stay visible below at all times.</p>
+      <noscript><p class="region-disclaimer"><strong>JavaScript is disabled:</strong> Automatic country highlighting is off; the full Worldwide Global Privacy Policy is displayed directly below.</p></noscript>
+    </section>
+
+    <details class="toc" open>
+      <summary>Table of Contents</summary>
+      <ol>
+        <li><a href="#s1">Developer Information &amp; Scope</a></li>
+        <li><a href="#s2">Data Processing Summary</a></li>
+        <li><a href="#s3">Local Gameplay Storage &amp; Android Backups</a></li>
+        <li><a href="#s4">Google AdMob &amp; UMP Consent</a></li>
+        <li><a href="#s5">Google Play Billing (AD-LITE &amp; VIP AD-FREE)</a></li>
+        <li><a href="#s6">What Blob Rush Does NOT Use</a></li>
+        <li><a href="#s7">Network Requests &amp; Device Permissions</a></li>
+        <li><a href="#s8">Data Sharing &amp; Legal Bases</a></li>
+        <li><a href="#s9">Data Retention &amp; Deletion</a></li>
+        <li><a href="#s10">Data Security &amp; International Transfers</a></li>
+        <li><a href="#s11">Children's Privacy</a></li>
+        <li><a href="#s12">Global &amp; Regional Privacy Rights</a></li>
+        <li><a href="#s13">Policy Changes &amp; Contact</a></li>
+      </ol>
+    </details>
+
+    <section id="s1">
+      <h2>1. Developer Information &amp; Scope</h2>
+      <p>This Privacy Policy applies to the Android game <strong>Blob Rush</strong> (package <code>com.turfin226.blobrush</code>, Capacitor Android build), distributed globally on Google Play by <strong>YunoAI</strong>.</p>
+      <p>For privacy inquiries, data deletion requests, or support, email us directly at <a href="mailto:reorcapital@gmail.com">reorcapital@gmail.com</a>.</p>
+    </section>
+
+    <section id="s2">
+      <h2>2. Information Collection Summary</h2>
+      <p>Blob Rush does <strong>not</strong> have user accounts, sign-ups, or developer-operated backend servers. We do not directly collect your name, phone number, physical address, or payment card numbers.</p>
+      <div class="table-wrap"><table class="data-table">
+        <thead>
+          <tr>
+            <th>Component</th>
+            <th>Data Handled</th>
+            <th>Where Stored / Processed</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Local Gameplay Storage</strong></td>
+            <td>Best score, coins, unlocked skins, upgrades &amp; active slider levels, daily gifts/streaks, daily missions, audio/haptic/shake settings, language, offline grace counter (<code>0–2</code>), daily shop ad counter (<code>0–8</code>), death counter, no-ads tier cache.</td>
+            <td>On your device inside WebView <code>localStorage</code> and Android <code>SharedPreferences</code> (<code>noAdsTier</code>). Never uploaded to any developer server.</td>
+          </tr>
+          <tr>
+            <td><strong>Google AdMob &amp; UMP</strong></td>
+            <td>Android Advertising ID (AAID), App Set / AdServices signals, IP address, coarse IP-derived location, device/OS metrics, ad impressions/clicks/diagnostics, consent string.</td>
+            <td>Processed by Google LLC via <code>@capacitor-community/admob</code> and UMP SDK under your consent choice.</td>
+          </tr>
+          <tr>
+            <td><strong>Google Play Billing (9.1.0)</strong></td>
+            <td>One-time SKU (<code>remove_ads</code> / <code>remove_all_ads</code>), purchase state (<code>PURCHASED</code> / <code>PENDING</code>), client <code>purchaseToken</code>, acknowledgement flag.</td>
+            <td>Processed by Google Play; verified client-side on device to unlock and restore purchases.</td>
+          </tr>
+          <tr>
+            <td><strong>Fonts &amp; External Legal Links</strong></td>
+            <td>IP address &amp; standard browser headers when fetching <code>Fredoka</code> font or opening legal pages in system browser.</td>
+            <td>Google Fonts (<code>fonts.googleapis.com</code> / <code>fonts.gstatic.com</code>) &amp; GitHub Pages CDN.</td>
+          </tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="s3">
+      <h2>3. Local Gameplay Storage &amp; Android Backup Behavior</h2>
+      <p>Blob Rush stores save state locally in WebView <code>localStorage</code> (17 gameplay keys, including <code>blobRushCoins</code>, <code>blobRushBestScore</code>, <code>blobRushUpgrades</code>, <code>blobRushUnlockedColors</code>, <code>blobRushDailyStreak</code>, <code>blobRushDailyMission</code>, <code>blobRushSettings</code>, <code>blobRushOfflineRuns</code>, <code>blobrush_shop_ad_day</code>, <code>blobrush_death_count</code>, and <code>blobRushRemoveAds</code>) and stores <code>noAdsTier</code> in Android <code>SharedPreferences</code>. No cookies or <code>sessionStorage</code> are used by the game.</p>
+      <p><strong>Important Android Backup Notice:</strong> The Android app manifest explicitly sets <code>android:allowBackup="true"</code> (with standard OS defaults). Clearing app data or uninstalling deletes local files on the device, but Google's Android Auto Backup or device migration—if enabled in your phone's system settings—may back up and restore copies of app preferences across reinstalls.</p>
+    </section>
+
+    <section id="s4">
+      <h2>4. Advertising &amp; UMP Consent (Google AdMob)</h2>
+      <p>Blob Rush integrates Google AdMob (App ID <code>ca-app-pub-7135509336156881~3593639928</code>) to display <strong>App Open</strong>, <strong>Interstitial</strong>, and optional <strong>Rewarded Video</strong> advertisements. (Blob Rush does not display Banner advertisements.) Depending on your region and consent settings, Google and certified partners may process your Android Advertising ID, IP address, approximate location derived from IP, device/OS details, performance diagnostics, and ad interaction metrics for ad serving, frequency capping, measurement, and fraud prevention.</p>
+      <p>Before initializing AdMob, Blob Rush invokes Google's User Messaging Platform (UMP) consent check (<code>requestConsentInfo</code> / <code>showConsentForm</code>) and skips AdMob initialization if <code>canRequestAds</code> is false. In regions where consent modification is required (such as the EEA/UK and applicable US states), <strong>Settings &rarr; Privacy Choices</strong> appears automatically inside the game to re-open Google's privacy options form (<code>showPrivacyOptionsForm</code>).</p>
+      <p>Learn more at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Disclosures</a>. Note: Blob Rush does not set an in-code AdMob age flag override (<code>tagForUnderAgeOfConsent</code> / <code>maxAdContentRating</code>); Play Console target audience and AdMob dashboard settings govern those controls.</p>
+      <p><strong>Remove Ads Note:</strong> Buying <strong>AD-LITE</strong> or <strong>VIP AD-FREE</strong> hides targeted ads as described in Section 5, but does not erase records stored by Google Play or replace device Ad ID reset options (Android <em>Settings &rarr; Google &rarr; Ads</em>).</p>
+    </section>
+
+    <section id="s5">
+      <h2>5. Google Play Billing (AD-LITE &amp; VIP AD-FREE)</h2>
+      <p>Blob Rush offers two optional <strong>one-time, non-consumable</strong> upgrades handled by Google Play Billing Library 9.1.0 (no subscriptions):</p>
+      <ul>
+        <li><strong>AD-LITE (<code>remove_ads</code>):</strong> Permanently removes forced Interstitial and App Open ads and unlocks unlimited offline play (bypassing the 2-run offline grace limit). Optional Rewarded Video ads (Shop Free Coins capped at 8/day, 1 Revive/run, 2x Run Coins, and Streak Restore) remain available.</li>
+        <li><strong>VIP AD-FREE (<code>remove_all_ads</code>):</strong> Permanently removes all ads (Interstitial, App Open, and Rewarded Video ads), unlocks unlimited offline play, and provides instant free Shop Coins (up to 8/day), instant free Revive (1/run), instant free 2x Coins (1/run), and 1 free Streak Save per calendar month.</li>
+      </ul>
+      <p>We never see or store payment card or bank details. During verification, acknowledgement (<code>acknowledgePurchase</code>), and silent automatic restoration, <code>BillingBridge</code> reads only purchase state, product ID, acknowledgement status, and client <code>purchaseToken</code> strictly on-device (no order IDs or purchases are transmitted to any developer server).</p>
+    </section>
+
+    <section id="s6">
+      <h2>6. What Blob Rush Does NOT Include</h2>
+      <p>To avoid any confusion with our other titles, Blob Rush does <strong>not</strong> include: Google Play Games Services, Google Tag Manager (GTM), Google Analytics (GA4), GameDistribution SDK, Firebase Analytics, Firebase Crashlytics, Sentry, Banner ads, or developer backend servers. All game visuals, SVGs, and audio are procedurally generated or bundled directly inside the app.</p>
+    </section>
+
+    <section id="s7">
+      <h2>7. Network Requests &amp; Android Permissions</h2>
+      <ul>
+        <li><strong>Permissions Declared:</strong> <code>INTERNET</code> (ads &amp; Play Billing), <code>VIBRATE</code> (native haptic feedback), and <code>AD_ID</code> (AdMob SDK), plus standard Google Play Billing / AdMob / AndroidX merged permissions (<code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_ADSERVICES_*</code>, <code>BILLING</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>).</li>
+        <li><strong>Fonts &amp; Legal Links:</strong> Loads the <code>Fredoka</code> font from Google Fonts and opens Privacy / Terms pages externally via the system browser when tapped in Settings.</li>
+        <li><strong>Regional Selector (Legal Pages Only):</strong> Uses local browser timezone/locale hints purely on-device (saved in <code>localStorage</code>) with zero external Geo-IP requests or tracking.</li>
+      </ul>
+    </section>
+
+    <section id="s8">
+      <h2>8. Data Sharing &amp; Legal Bases</h2>
+      <p>We do not sell user databases. Limited technical/SDK data is processed by Google LLC (Google AdMob, Google Play Billing, Google Fonts) and GitHub Pages (static legal page hosting).</p>
+      <p>Where legal-basis laws apply (such as GDPR / UK GDPR), personalized advertising identifiers and ad storage require your <strong>prior Consent</strong> via Google UMP—we do not rely on legitimate interests where consent is legally required. Play Billing purchase verification/acknowledgement and basic fraud prevention rely on <strong>contract performance</strong> or strictly necessary <strong>legitimate interests</strong>.</p>
+    </section>
+
+    <section id="s9">
+      <h2>9. Data Retention &amp; Deletion</h2>
+      <ul>
+        <li><strong>Developer-Controlled Data:</strong> No player account profiles exist. Local device saves persist until cleared or uninstalled (subject to Android Auto Backup). Support emails sent to <a href="mailto:reorcapital@gmail.com">reorcapital@gmail.com</a> are retained only as long as necessary to resolve requests and satisfy legal obligations.</li>
+        <li><strong>Google SDK Data:</strong> Retained and deleted according to Google's privacy policies.</li>
+        <li><strong>Deletion Requests:</strong> Email <a href="mailto:reorcapital@gmail.com">reorcapital@gmail.com</a> to delete support correspondence, reset Android Advertising ID in phone settings, or uninstall the game. We aim to reply within 30 days.</li>
+      </ul>
+    </section>
+
+    <section id="s10">
+      <h2>10. Data Security &amp; International Data Transfers</h2>
+      <p>Google SDKs and legal pages communicate over HTTPS/TLS encryption, and Android isolates app preferences via OS sandboxing; however, no electronic storage or network transmission is guaranteed 100% secure. Google operates global infrastructure (including in the United States), subject to Google's international data-transfer safeguards.</p>
+    </section>
+
+    <section id="s11">
+      <h2>11. Children's Privacy</h2>
+      <p>Blob Rush is designed for a general audience and is <strong>not</strong> directed to children under 13 (or higher regional digital consent thresholds—such as 13–16 in EU states, 14 in Quebec, or under 18 under frameworks like India's DPDP Act or Brazil's Digital ECA). We do not knowingly collect personal information from children or direct behavioral advertising where prohibited. Contact <a href="mailto:reorcapital@gmail.com">reorcapital@gmail.com</a> for prompt assistance.</p>
+    </section>
+
+    <section id="s12">
+      <h2>12. Global &amp; Regional Privacy Rights</h2>
+      <p>Depending on your region and statutory thresholds, additional privacy rights may apply:</p>
+
+      <div id="reg-eea" class="region-card" data-region="eea" data-summary="EU/EEA &amp; Switzerland: UMP opt-in consent before personalized ads, Settings -> Privacy Choices withdrawal, age 13-16 GDPR rules.">
+        <h3>European Economic Area (EEA GDPR) &amp; Switzerland (Swiss FADP)</h3>
+        <p>Under GDPR and ePrivacy rules, personalized ads and ad identifiers require opt-in consent. Digital consent ages vary between 13 and 16 across EU states (discernment capacity under Swiss FADP). You hold rights of access, rectification, erasure, restriction, portability, objection, consent withdrawal anytime via <strong>Settings &rarr; Privacy Choices</strong>, and complaint rights with your supervisory authority (or Swiss FDPIC).</p>
+      </div>
+
+      <div id="reg-uk" class="region-card" data-region="uk" data-summary="United Kingdom (UK GDPR &amp; Children's Code): access, erasure, Privacy Choices withdrawal, ICO complaint rights, under-18 AADC awareness.">
+        <h3>United Kingdom (UK GDPR &amp; Age Appropriate Design Code)</h3>
+        <p>UK residents hold UK GDPR access, correction, erasure, restriction, portability, objection, and consent-withdrawal rights (via <strong>Settings &rarr; Privacy Choices</strong>), plus ICO complaint rights. Under-18 safeguards apply where likely accessed by minors.</p>
+      </div>
+
+      <div id="reg-us" class="region-card" data-region="us" data-summary="United States (COPPA &amp; State Privacy Laws): UMP Privacy Choices &amp; Android Ad ID opt-out of targeted ads; thresholds noted.">
+        <h3>United States (Federal COPPA &amp; State Privacy Laws — CA CCPA/CPRA, TX, VA, CO, CT &amp; Others)</h3>
+        <p>US state statutes (including California CCPA/CPRA, Virginia VCDPA, Colorado CPA, Connecticut CTDPA, Texas TDPSA, Tennessee TIPA, and other active state laws) generally apply above specific revenue, consumer-count, or data-sale thresholds (Texas/Nebraska exempt qualifying small businesses). We do not sell personal information for money. US residents in covered states can opt out of targeted advertising via <strong>Settings &rarr; Privacy Choices</strong> (where shown via UMP) or Android <em>Settings &rarr; Google &rarr; Ads</em> without discrimination.</p>
+      </div>
+
+      <div id="reg-in" class="region-card" data-region="in" data-summary="India (DPDP Act 2023 &amp; Rules 2025): under-18 parental consent &amp; strict ban on behavioral tracking/targeted ads for minors under 18.">
+        <h3>India (Digital Personal Data Protection Act, 2023 &amp; Rules 2025)</h3>
+        <p>Indian users hold rights of access summary, correction, updating, erasure, grievance redressal, and nomination under the DPDP Act (as provisions commence, including Section 9 enforceability scheduled May 2027). Under Indian law, individuals under <strong>18 years</strong> are children, and behavioral tracking/targeted ads directed at children under 18 are strictly prohibited.</p>
+      </div>
+
+      <div id="reg-br" class="region-card" data-region="br" data-summary="Brazil (LGPD &amp; Digital ECA): confirmation, access, correction, deletion, revocation of consent, and strict youth profiling protections.">
+        <h3>Brazil (LGPD &amp; Digital ECA)</h3>
+        <p>Under LGPD, you have rights to confirm processing, access, correct, anonymize/delete, port data, revoke consent, and petition the ANPD. Brazil's Digital ECA (Law No. 15.211/2025) prohibits behavioral profiling and targeted ads for children and adolescents.</p>
+      </div>
+
+      <div id="reg-ca" class="region-card" data-region="ca" data-summary="Canada (PIPEDA &amp; Quebec Law 25): meaningful consent, access/correction rights, age-14 consent threshold in Quebec.">
+        <h3>Canada (PIPEDA &amp; Quebec Law 25)</h3>
+        <p>Canadian residents hold rights of access, accuracy challenge, and consent withdrawal. Under Quebec Law 25, tracking/profiling requires express opt-in and age-14 parental consent applies; contact our Privacy Contact at <a href="mailto:reorcapital@gmail.com">reorcapital@gmail.com</a>.</p>
+      </div>
+
+      <div id="reg-apac-za" class="region-card" data-region="au,nz,jp,kr,apac,id,za" data-summary="Asia-Pacific &amp; South Africa (AU/NZ/JP/KR/SG/TH/ID/ZA): cross-border safeguards, under-18 protections in Indonesia/South Africa.">
+        <h3>Australia, New Zealand, Japan, South Korea, Singapore, Thailand, Indonesia &amp; South Africa</h3>
+        <p>Where local privacy statutes apply (Australian Privacy Act, NZ Privacy Act 2020, Japan APPI, South Korea PIPA, Singapore PDPA, Thailand PDPA, Indonesia PDP Law No. 27/2022, South Africa POPIA), you may exercise applicable access, correction, or consent-withdrawal rights, noting under-18 rules in Indonesia and South Africa and civil capacity rules (10–20) in Thailand.</p>
+      </div>
+    </section>
+
+    <section id="s13">
+      <h2>13. Changes to This Policy &amp; Contact Information</h2>
+      <p>We may update this Privacy Policy when Blob Rush features, SDKs, or laws change. Material updates will reflect a new revision date and renewed consent prompts where required.</p>
+      <p><strong>Contact Email:</strong> <a href="mailto:reorcapital@gmail.com">reorcapital@gmail.com</a> &middot; <strong>Related Document:</strong> <a href="terms.html">Terms &amp; Conditions</a></p>
+    </section>
+
+    <footer class="doc-foot">
+      <span>Blob Rush (<code>com.turfin226.blobrush</code>) &middot; YunoAI</span>
+      <span><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms &amp; Conditions</a></span>
+    </footer>
+  </main>
+  <script src="legal-region.js"></script>
+</body>
+</html>
