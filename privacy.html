@@ -79,7 +79,7 @@
           <tr>
             <td><strong>Local Gameplay Storage</strong></td>
             <td>Best score, coins, unlocked skins, upgrades &amp; active slider levels, daily gifts/streaks, daily missions, audio/haptic/shake settings, language, offline grace counter (<code>0–2</code>), daily shop ad counter (<code>0–8</code>), death counter, no-ads tier cache.</td>
-            <td>On your device inside WebView <code>localStorage</code> and Android <code>SharedPreferences</code> (<code>noAdsTier</code>). Never uploaded to any developer server.</td>
+            <td>On your device inside WebView <code>localStorage</code> and Android <code>SharedPreferences</code> (<code>noAdsTier</code> and local progress backup). Never uploaded to any developer server.</td>
           </tr>
           <tr>
             <td><strong>Google AdMob &amp; UMP</strong></td>
@@ -92,8 +92,8 @@
             <td>Processed by Google Play; verified client-side on device to unlock and restore purchases.</td>
           </tr>
           <tr>
-            <td><strong>Fonts &amp; External Links</strong></td>
-            <td>IP address &amp; standard browser headers when fetching <code>Fredoka</code> font or opening legal pages / Play Store links (e.g., Cube Run) in the system browser.</td>
+            <td><strong>Fonts, Version Check &amp; Store Links</strong></td>
+            <td>IP address &amp; standard headers when fetching <code>Fredoka</code> font, checking read-only <code>version.json</code> for in-app update prompts, or opening legal pages / Google Play Store links (e.g., Cube Run).</td>
             <td>Google Fonts (<code>fonts.googleapis.com</code> / <code>fonts.gstatic.com</code>), Google Play, &amp; GitHub Pages CDN.</td>
           </tr>
         </tbody>
@@ -102,7 +102,7 @@
 
     <section id="s3">
       <h2>3. Local Gameplay Storage &amp; Android Backup Behavior</h2>
-      <p>Blob Rush stores save state locally in WebView <code>localStorage</code> (17 gameplay keys, including <code>blobRushCoins</code>, <code>blobRushBestScore</code>, <code>blobRushUpgrades</code>, <code>blobRushUnlockedColors</code>, <code>blobRushDailyStreak</code>, <code>blobRushDailyMission</code>, <code>blobRushSettings</code>, <code>blobRushOfflineRuns</code>, <code>blobrush_shop_ad_day</code>, <code>blobrush_death_count</code>, and <code>blobRushRemoveAds</code>) and stores <code>noAdsTier</code> in Android <code>SharedPreferences</code>. No cookies or <code>sessionStorage</code> are used by the game.</p>
+      <p>Blob Rush stores save state locally in WebView <code>localStorage</code> (17 gameplay keys, including <code>blobRushCoins</code>, <code>blobRushBestScore</code>, <code>blobRushUpgrades</code>, <code>blobRushUnlockedColors</code>, <code>blobRushDailyStreak</code>, <code>blobRushDailyMission</code>, <code>blobRushSettings</code>, <code>blobRushOfflineRuns</code>, <code>blobrush_shop_ad_day</code>, <code>blobrush_death_count</code>, and <code>blobRushRemoveAds</code>) and stores <code>noAdsTier</code> plus a local save backup in Android <code>SharedPreferences</code> (<code>BlobRushProgress</code>). No cookies or <code>sessionStorage</code> are used by the game.</p>
       <p><strong>Important Android Backup Notice:</strong> The Android app manifest explicitly sets <code>android:allowBackup="true"</code> (with standard OS defaults). Clearing app data or uninstalling deletes local files on the device, but Google's Android Auto Backup or device migration—if enabled in your phone's system settings—may back up and restore copies of app preferences across reinstalls.</p>
     </section>
 
@@ -133,7 +133,7 @@
       <h2>7. Network Requests &amp; Android Permissions</h2>
       <ul>
         <li><strong>Permissions Declared:</strong> <code>INTERNET</code> (ads &amp; Play Billing), <code>VIBRATE</code> (native haptic feedback), and <code>AD_ID</code> (AdMob SDK), plus standard Google Play Billing / AdMob / AndroidX merged permissions (<code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_ADSERVICES_*</code>, <code>BILLING</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>).</li>
-        <li><strong>Fonts &amp; External Links:</strong> Loads the <code>Fredoka</code> font from Google Fonts and opens Privacy, Terms, or external Google Play Store links (such as Cube Run) via the system browser when tapped.</li>
+        <li><strong>Fonts, Update Check &amp; External Links:</strong> Loads the <code>Fredoka</code> font from Google Fonts, reads static <code>version.json</code> on GitHub Pages to check whether a newer Play Store version exists, and opens Privacy, Terms, or Google Play Store links via Android's Play Store app or system browser when tapped.</li>
         <li><strong>Regional Selector (Legal Pages Only):</strong> Uses local browser timezone/locale hints purely on-device (saved in <code>localStorage</code>) with zero external Geo-IP requests or tracking.</li>
       </ul>
     </section>
